@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise Invoice & GRN Processor",
+  "description": "A high-fidelity ERP workspace for multi-line PO mapping, OCR verification, and 12-step GRN creation workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
